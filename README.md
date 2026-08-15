@@ -274,22 +274,7 @@ Refer to [docs/testing.md](docs/testing.md) for detailed test procedures.
 
 ---
 
-## 20. Project Folder Structure
 
-```text
-LPG-Gas-Leakage-Detector/
-│
-├── README.md                          # Main project overview & documentation
-│
-├── src/
-│   └── LPG_Gas_Leakage_Detector.ino   # Main Arduino source code sketch
-│
-├── docs/
-│   ├── working_principle.md           # Detailed technical working principle & theory
-│   ├── hardware_connections.md        # Complete pin connections & power guide
-│   └── testing.md                     # Step-by-step test matrix & calibration guide
-│
-└── images/
     ├── circuit_diagram.png            # Circuit schematic wiring diagram
     ├── prototype.jpg                  # Project prototype hardware layout graphic
     └── lcd_display.jpg                # 16x2 LCD screen state representation

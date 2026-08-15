@@ -4,7 +4,6 @@
 ![C++](https://img.shields.io/badge/Language-Embedded%20C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![GSM](https://img.shields.io/badge/Communication-SIM900A%20GSM-FF6F00?style=for-the-badge)
 ![IoT Safety](https://img.shields.io/badge/Domain-IoT%20%26%20Safety-10B981?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)
 
 An automated, real-time IoT safety project designed to detect Liquefied Petroleum Gas (LPG) leakage and trigger immediate visual and cellular alerts (SMS and phone call) to prevent fire accidents and hazardous gas exposure in homes and industrial environments.
 
@@ -281,7 +280,6 @@ Refer to [docs/testing.md](docs/testing.md) for detailed test procedures.
 LPG-Gas-Leakage-Detector/
 │
 ├── README.md                          # Main project overview & documentation
-├── LICENSE                            # MIT License file
 │
 ├── src/
 │   └── LPG_Gas_Leakage_Detector.ino   # Main Arduino source code sketch
@@ -296,9 +294,3 @@ LPG-Gas-Leakage-Detector/
     ├── prototype.jpg                  # Project prototype hardware layout graphic
     └── lcd_display.jpg                # 16x2 LCD screen state representation
 ```
-
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
